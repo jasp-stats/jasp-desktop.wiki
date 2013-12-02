@@ -5,7 +5,7 @@ the google style guide is the starting point, and is [here](https://google-style
 but with the following tweaks:
 
 #### 2. Indentifiers
-always use variable.name, never use variableName.
+always use `variable.name`, never use `variableName`.
 
 functions to be visible outside the package are of the form `FunctionName()`, functions for internal use only (private functions) are of the form `.functionName()`
 
