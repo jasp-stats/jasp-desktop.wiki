@@ -34,4 +34,19 @@ Many of the JASP analyses in 'Common' module have unit tests. This project invol
 
 **Recommendations** - Many analyses already [have unit tests](https://github.com/jasp-stats/jasp-desktop/tree/development/JASP-Tests/R/tests/testthat). We recommend that you take a look at this to get a basic understanding. A good point to start is to write tests for the Summary stats module. These are straight forward. A good proposal will include the ways to tackle analyses that involve sampling.
 
+## QML for UI elements
+
+JASP recently moved to Qt 5.10 (deprecated WebKit is replaced with WebEngine and to use the flexibility of QML). This project involves converting the existing Qt ui forms in the 'Common module' to QML. The main goal of this project will be to create generalized ui components (for example, a container to show the available fields, a container for table elements, Bayes factor group box, etc.) This feature will eventually help enthusiasts to re-use the generalized ui elements in creating new analysis forms.
+
+**Difficulty** - 7/10
+
+**Deliverables** - QML (ui containers) for standard components.
+
+**Necessary knowledge** - A good understanding of C++. Knowledge of Qt is required ([QML](https://doc.qt.io/qt-5/qmlapplications.html) knowledge is a plus).
+
+**Potential mentor(s)** - Bruno, Frans, Akash
+
+**Recommendations** - We recommend that you follow the qml tutorial available on Qt website. This should give you an understanding of the flexibilities it offers. Looking at existing [standard widgets](https://github.com/jasp-stats/jasp-desktop/tree/development/JASP-Desktop/widgets) that JASP offers would help in getting to know the codebase. 
+
+
 
