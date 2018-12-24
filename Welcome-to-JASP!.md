@@ -1,1 +1,0 @@
-[JASP R style guide](R style guide)
