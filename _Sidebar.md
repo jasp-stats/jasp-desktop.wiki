@@ -2,10 +2,9 @@
 * Developer Reference
   * [[Building JASP|Guide-to-building-JASP]]
   * [[Implementing R Analyses|How-to-Write-R-Analyses-for-JASP]]
-  * [[jaspResults|jaspResults]]
   * [[Error list|List-of-Error-Messages]]
   * [[Creating a module|moduleCreation]]
-  * [[Adding new Analyses|analysisAddition]]
+  * [[Making a QML interface|Making-a-QML-interface]]
 
 * Coding style, misc
   * [[Rebasing your repo|Rebasing-your-repo]]
