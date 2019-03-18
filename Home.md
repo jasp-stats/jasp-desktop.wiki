@@ -7,10 +7,9 @@ Development
 
 * [[Building JASP|Guide-to-building-JASP]] - Dependencies and using Qt.
 * [[Implementing R Analyses|How-to-Write-R-Analyses-for-JASP]] - How to write R Analyses for JASP.
-* [[jaspResults|jaspResults]]
 * [[Error list|List-of-Error-Messages]] - Error messages produced by JASP.
 * [[Creating a module|moduleCreation]] - How to create & distribute a new module in JASP. Details about using QML, JASP.Theme, etc.
-* [[Adding new Analyses|analysisAddition]]
+* [[Making a QML interface|Making-a-QML-interface]]
 
 ### Coding Style, misc
 
