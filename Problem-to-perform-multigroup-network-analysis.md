@@ -1,0 +1,1 @@
+When I use the network analysis in 2 groups I find that it is not possible because an indicator does not show variance, according to the general analysis network that indicator is located at the center, I would like to know why this happens.I am using 4 instruments.
